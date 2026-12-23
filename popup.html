@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><link rel="stylesheet" href="popup.css"><title>本地购物比价</title>
+<body><h1>购物比价助手</h1><p>本地快照 · 不自动联网查询价格</p><button id="capture">读取当前商品页</button><div id="status" role="status"></div>
+<form id="form"><label>商品标题<input id="title" required maxlength="200"></label><label>商品链接<input id="url" type="url" required></label>
+<div class="row"><label>价格<input id="price" required inputmode="decimal"></label><label>货币<input id="currency" value="CNY" required maxlength="3"></label></div><button>保存 / 更新价格</button><button id="reset" type="button">清空表单</button></form>
+<p>按货币分组、价格升序。不同货币不换算；价格不含未标注运费。</p><main id="items"></main><details><summary>数据源扩展状态</summary><div id="providers"></div></details>
+<script type="module" src="popup.js"></script></body></html>

@@ -1,0 +1,5 @@
+node_modules/
+work/
+browser-test-result.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"本地购物比价助手","version":"0.1.0","description":"从当前商品页提取可见价格，并在本机保存比较与历史。","permissions":["activeTab","scripting","storage"],"background":{"service_worker":"background.js"},"action":{"default_popup":"popup.html","default_title":"购物比价"}}
